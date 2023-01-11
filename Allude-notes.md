@@ -1,6 +1,7 @@
 # kroki
 
-https://kroki.io/#how
+@sylvainbonnot found this excellent resource: [kroki](https://kroki.io/)
+
 
 ## code codec
 
