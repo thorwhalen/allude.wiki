@@ -1,6 +1,8 @@
 
 # Generating images to describe concepts
 
+Copied to [oa issue](https://github.com/thorwhalen/oa/issues/1).
+
 Useful to include in slides and/or videos when making presentations.
 
 ```python
